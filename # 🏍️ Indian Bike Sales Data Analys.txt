@@ -1,0 +1,79 @@
+# 🏍️ Indian Bike Sales Data Analysis
+
+## 📌 Project Overview
+This project analyzes Indian bike sales data to uncover pricing trends, brand performance, and market patterns. The goal is to derive meaningful insights that support data-driven decision-making.
+
+---
+
+## 🎯 Objectives
+- Analyze bike pricing across different brands
+- Identify top-performing brands and categories
+- Understand customer preferences and trends
+- Perform data cleaning and preprocessing
+
+---
+
+## 🛠️ Tools & Technologies Used
+- Python 🐍
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Power BI (for dashboard visualization)
+- Jupyter Notebook
+
+---
+
+## 📂 Dataset
+- Indian Bike Sales Dataset (CSV format)
+- Features include:
+  - Bike Name
+  - Brand
+  - Price
+  - Engine Capacity
+  - Mileage
+  - Fuel Type
+
+---
+
+## ⚙️ Steps Performed
+
+### 1. Data Cleaning
+- Removed missing and null values
+- Standardized price and numeric columns
+- Handled inconsistent data entries
+
+### 2. Data Preprocessing
+- Converted categorical and numerical data types
+- Removed duplicates
+- Prepared dataset for analysis
+
+### 3. Exploratory Data Analysis (EDA)
+- Brand-wise price comparison
+- Engine capacity vs price analysis
+- Mileage trends across bikes
+- Distribution of fuel types
+
+---
+
+## 📈 Key Insights
+- Premium brands have significantly higher pricing
+- Engine capacity strongly influences price
+- Mileage varies widely across segments
+- Certain brands dominate the mid-range segment
+
+---
+
+## 📊 Visualizations
+- Bar charts for brand comparison
+- Scatter plots for engine vs price
+- Distribution plots for mileage
+- Insights visualized using Power BI dashboards
+
+---
+
+## 🚀 How to Run
+
+1. Clone the repository:
+```bash
+git clone https://github.com/your-username/your-repo-name.git
